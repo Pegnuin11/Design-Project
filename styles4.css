@@ -1,0 +1,152 @@
+header {
+    width: 100%;
+    height: 100px;
+    background-color: rgb(113, 217, 227);
+    text-align: center;
+    position: fixed;
+    z-index: 2;
+}
+
+.header {
+    position: relative;
+    top: 30px;
+    text-align: center;
+    z-index: 3;
+    color: black;
+    margin: 0px;
+}
+
+.header-triangle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background-color: rgb(160, 32, 240);
+    z-index: 1;
+    clip-path: polygon(0% 0%, 55% 100%, 0% 100%);
+}
+
+
+nav {
+    position: fixed;
+    top: 100px;
+    width: 100%;
+    z-index: 5;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: black;
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 18px 32px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: rgb(155, 15, 3);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(112, 3, 115);
+    color: white;
+}
+
+.selector-box {
+    width: 70%;
+    margin: 40px auto;
+    font-family: Arial, sans-serif;
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
+}
+
+.selector-box h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.selector-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+.selector-box label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+
+.selector-box select {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+}
+
+.selector-box input[type="submit"] {
+    margin-top: 30px;
+    padding: 15px;
+    font-size: 18px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.selector-box input[type="submit"]:hover {
+    background-color: darkred;
+}
+
+#resultBox {
+    margin-top: 40px;
+    text-align: center;
+    background-color: #2a2a2a;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+#resultTitle {
+    font-size: 32px;
+    color: red;
+}
+
+#resultText {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+#search {
+    padding: 6px;
+    margin-left: 900px;
+    border-color: aqua;
+    border-width: 4px;
+    border-radius: 4px;
+}
+
+button {
+    padding: 6px;
+    margin-top: 12px;
+    background-color: aqua;
+    color: black;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+}

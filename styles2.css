@@ -1,0 +1,571 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(186, 80, 149);
+}
+
+header {
+    width: 100%;
+    height: 100px;
+    background-color: rgb(113, 217, 227);
+    text-align: center;
+    position: fixed;
+    z-index: 2;
+}
+
+.header {
+    position: relative;
+    top: 30px;
+    text-align: center;
+    z-index: 3;
+}
+
+.header-triangle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background-color: rgb(160, 32, 240);
+    z-index: 1;
+    clip-path: polygon(0% 0%, 55% 100%, 0% 100%);
+}
+
+nav {
+    position: fixed;
+    width: 100%;
+    top: 100px;
+    z-index: 4;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: black;
+}
+
+ul li {
+    float: left;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 18px 32px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    background-color: rgba(155, 15, 3);
+}
+
+
+
+.arrow-line {
+    position: absolute;
+    width: 50px;
+    height: 8000px;
+    background: black;
+    margin: 60px auto;
+    border-radius: 2px;
+    left: 50%;
+    top: 20%;
+    border-radius: 15px;
+}
+
+.arrow-line::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -60px; 
+    transform: translateX(-50%);
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    border-top: 80px solid black;
+}
+
+.headercards{
+    position: relative;
+    text-align: center;
+    z-index: 2;
+    align-items: center;
+}
+
+
+.background1800{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 200px;
+    left: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+
+.background1875{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 700px;
+    right: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+
+.background188090{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 1200px;
+    left: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.background1920{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 1700px;
+    right: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.background1930{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 2200px;
+    left: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.background1940{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 2700px;
+    right: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.background1950{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 3200px;
+    left: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.background1960{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 3700px;
+    right: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.background1970{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 4200px;
+    left: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.background1980{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 4700px;
+    right: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.background1990{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 5200px;
+    left: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.backgroundEarly2000{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 5700px;
+    right: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.background2000{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 6200px;
+    left: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.background2010{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 6700px;
+    right: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.background2020{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 7200px;
+    left: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.backgroundModern{
+    position: absolute;
+    height: 300px;
+    width: 700px;
+    background-color: aqua;
+    z-index: 1;
+    top: 7700px;
+    right: 50px;
+    padding: 20px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.image1800{
+    background-image: url(https://www.sportsnet.ca/wp-content/uploads/2015/03/SPNM02_OLDSTICK01.jpg);
+    top: 200px;
+    right: 50px;
+    height: 300px;
+    width: 700px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.image1875{
+    background-image: url(https://cloudfront-us-east-1.images.arcpublishing.com/gray/CXZWQVFLMZK3HBXWC6YKLPXLNQ.jpg);
+    top: 700px;
+    left: 50px;
+    height: 300px;
+    width: 700px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.image188090{
+    background-image: url(https://www.ctvnews.ca/resizer/v2/UK5WRCBELF6HNF5XOUS5Z3CW6U.jpg?smart=true&auth=a417f78abdffebf6c7d72103f3a5df24eb2891fcbf535022e42329298122f85e&width=1200&height=630);
+    top: 1200px;
+    right: 50px;
+    height: 300px;
+    width: 700px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.image1920{
+    background-image: url(https://unitedsport.ca/cdn/shop/products/Shop-Winnwell-Senior-Wood-RXW-Classic-Hockey-Player-Stick-Edmonton-Canada.jpg?v=1626465941);
+    top: 1700px;
+    left: 50px;
+    height: 300px;
+    width: 700px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.image1930{
+    background-image: url(https://greyflannelauctions.com/wp-content/uploads/2024/11/circa-1960-eddie-giacomin-ahl-providence-reds-game-used-multi-signed-goalie-stick.jpg);
+    top: 2000px;
+    right: 250px;
+    height: 700px;
+    width: 300px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    transform: rotate(90deg);
+    border: 5px solid black;
+}
+
+.image1940{
+    background-image: url(https://i.redd.it/5n0t2ltyrby41.jpg);
+    top: 2700px;
+    left: 50px;
+    height: 300px;
+    width: 700px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.image1950{
+    background-image: url(https://en.sportdirect.ca/cdn/shop/products/hockey_EL-93_BLK.jpg?v=1571680830&width=1200);
+    top: 3000px;
+    right: 250px;
+    height: 700px;
+    width: 300px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    transform: rotate(90deg);
+    border: 5px solid black;
+}
+
+.image1960{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbMeSDA7UuO3S0GcMNuOioBbiHw7ve1GLE-g&s);
+    top: 3500px;
+    left: 250px;
+    height: 700px;
+    width: 300px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    transform: rotate(90deg);
+    border: 5px solid black;
+}
+
+.image1970{
+    background-image: url(https://gameusedonly.com/wp-content/uploads/2020/04/Gripper-Gretzky-Aluminum-First-Used-1.jpg);
+    top: 4200px;
+    right: 50px;
+    height: 300px;
+    width: 700px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.image1980{
+    background-image: url(https://preview.redd.it/hockey-sticks-circa-1980s-use-or-upgrade-v0-7n9iqq9fduqd1.jpg?width=4032&format=pjpg&auto=webp&s=dd22880c6f9cc0248eed9ac9bf771413cf30d8da);
+    top: 4700px;
+    left: 50px;
+    height: 300px;
+    width: 700px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.image1990{
+    background-image: url(https://typesofsnipes.weebly.com/uploads/4/7/9/0/47902515/1559218_orig.jpg);
+    top: 5200px;
+    right: 50px;
+    height: 300px;
+    width: 700px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.imageearly2000{
+    background-image: url(https://i.redd.it/updated-2000s-stick-collection-v0-vrdw3qombire1.jpg?width=4032&format=pjpg&auto=webp&s=0c35087e715337874a3791ca15a42c166b1c3678);
+    top: 5700px;
+    left: 50px;
+    height: 300px;
+    width: 700px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.image2000{
+    background-image: url(https://caledoniathunder.ca/public/images/teams/1868/articles/Stick_Flex.jpg);
+    top: 6200px;
+    right: 50px;
+    height: 300px;
+    width: 700px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.image2010{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFWz1k19KDtSdSIGxutW-6LIOPPXSDSVkIMA&s);
+    top: 6500px;
+    left: 250px;
+    height: 700px;
+    width: 300px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    transform: rotate(90deg);
+    border: 5px solid black;
+}
+
+.image2020{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhvgrmdwiQS9MEbYPIoFG19Ct0jFR4ejEVsg&s);
+    top: 7200px;
+    right: 50px;
+    height: 300px;
+    width: 700px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.imagemodern{
+    background-image: url(https://unitedsport.ca/cdn/shop/files/bauer-junior-pulse-hockey-player-stick-1.jpg?v=1757706268&width=750);
+    top: 7700px;
+    left: 50px;
+    height: 300px;
+    width: 700px;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+#search {
+    padding: 6px;
+    margin-left: 900px;
+    border-color: aqua;
+    border-width: 4px;
+    border-radius: 4px;
+}
+
+button {
+    padding: 6px;
+    margin-top: 12px;
+    background-color: aqua;
+    color: black;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+}

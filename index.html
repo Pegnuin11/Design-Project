@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Home Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1 class="header">Home Page</h1>
+        <div class="header-triangle"></div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home Page</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="design.html">Design</a></li>
+            <li><a href="form.html">Stick Selector</a></li>
+            <li><a href="table.html">Hockey Sticks & Player Fit</a></li>
+            <li><input type="text" id="search" placeholder="Search Page"
+                    onkeydown="if(event.key === 'Enter') goToPage()">
+                <button onclick="goToPage()">Go</button>
+            </li>
+        </ul>
+    </nav>
+    <br><br><br><br><br><br><br><br><br><br>
+
+    <section class="hockey-stick-text">
+        <h1 class="hockey-stick-title">The Hockey Stick</h1>
+        The hockey stick is one of the most important pieces of equipment in the game of hockey. It is used for passing,
+        shooting, stickhandling, and controlling the puck. Over hundreds of years, hockey sticks have evolved from
+        simple
+        hand-carved wooden tools into highly advanced pieces of sporting equipment made from lightweight composite
+        materials. Modern sticks are carefully engineered with specialized blade patterns, flex ratings, kick points,
+        and
+        grip technologies to help players maximize their performance on the ice. Different sticks are designed for
+        different types of players, allowing forwards, defensemen, and goaltenders to choose equipment that matches
+        their
+        style of play. The history and design of the hockey stick reflect the constant innovation of the sport, with
+        each
+        generation becoming lighter, stronger, and more effective than the last. This website explores the history,
+        construction, design features, and different types of hockey sticks used by players today.
+    </section>
+    <main>
+        <section id="stickcarousel"></section>
+    </main>
+    <div class="arrow-line"></div>
+    <a href="history.html">
+        <section class="stick1800">Pre-1800s (Indigenous origins)</section>
+    </a>
+    <a href="history.html">
+        <section class="stick1870">1870s</section>
+    </a>
+    <a href="history.html">
+        <section class="stick1920">1920s</section>
+    </a>
+    <a href="history.html">
+        <section class="stick1960">1960s</section>
+    </a>
+    <a href="history.html">
+        <section class="modernstick">1990s-Present</section>
+    </a>
+    <script>
+        function goToPage() {
+
+            let search = document
+                .getElementById("search")
+                .value
+                .toLowerCase()
+                .trim();
+
+            let searchNumber = Number(search);
+
+            if (
+                search === "home" ||
+                search === "home page" ||
+                search === "homepage" ||
+                search === "index"
+            ) {
+                window.location.href = "index.html";
+            }
+
+            else if (
+                search === "history" ||
+                search === "history page" ||
+                search === "historypage" ||
+                search === "modern" ||
+                search === "modern day" ||
+                search === "modernday" ||
+                (!isNaN(searchNumber) && searchNumber >= 1800 && searchNumber <= 2026)
+            ) {
+                window.location.href = "history.html";
+            }
+
+            else if (
+                search === "parts" ||
+                search === "parts page" ||
+                search === "partspage" ||
+                search === "designpage" ||
+                search === "design page" ||
+                search === "design"
+            ) {
+                window.location.href = "design.html";
+            }
+
+            else if (
+                search === "stick picker" ||
+                search === "stickpicker" ||
+                search === "picker" ||
+                search === "custom" ||
+                search === "chooser" ||
+                search === "stick selector" ||
+                search === "stickselecotr" ||
+                search === "selector"
+            ) {
+                window.location.href = "form.html";
+            }
+
+            else if (
+                search === "table" ||
+                search === "players" ||
+                search === "type" ||
+                search === "types"
+            ) {
+                window.location.href = "table.html";
+            }
+
+            else if (
+                search === "katz"
+            ) {
+                window.location.href = "katz.html";
+            }
+
+            else {
+                alert("Page not found");
+            }
+        }
+    </script>
+
+</body>
+
+</html>

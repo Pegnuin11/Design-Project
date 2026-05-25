@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(186, 80, 149);
+}
+
+header {
+    width: 100%;
+    height: 100px;
+    background-color: rgb(113, 217, 227);
+    text-align: center;
+    position: fixed;
+    z-index: 2;
+}
+
+.header {
+    position: relative;
+    top: 30px;
+    text-align: center;
+    z-index: 3;
+}
+
+.header-triangle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background-color: rgb(160, 32, 240);
+    z-index: 1;
+    clip-path: polygon(0% 0%, 55% 100%, 0% 100%);
+}
+
+
+nav {
+    position: fixed;
+    width: 100%;
+    top: 100px;
+    z-index: 2;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: black;
+}
+
+ul li {
+    float: left;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 18px 32px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    background-color: rgba(155, 15, 3);
+}
+
+
+#stickcarousel {
+    background-image: url(stick.jpg);
+    left: 900px;
+    top: -475px;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 450px;
+    width: 900px;
+    border: 3px solid black;
+    display: inline-block;
+    background-size: 900px 450px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    text-align: center;
+    color: black;
+    z-index: 1;
+}
+
+.hockey-stick-text {
+    max-width: 700px;
+    font-size: larger;
+    margin: 40px;
+    padding: 15px;
+    background-color: aqua;
+    border-radius: 15px;
+    border: 5px solid black;
+}
+
+.hockey-stick-title {
+    margin: 40px;
+}
+
+.arrow-line {
+    position: absolute;
+    width: 1700px;
+    height: 50px;
+    background: black;
+    margin: 60px auto;
+    border-radius: 2px;
+    top: 1000px;
+    left: 5%;
+    border-radius: 15px;
+}
+
+.arrow-line::after {
+    content: "";
+    position: absolute;
+    right: -60px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-top: 60px solid transparent;
+    border-bottom: 60px solid transparent;
+    border-left: 80px solid black;
+}
+
+.stick1800 {
+    height: 100px;
+    width: 200px;
+    display: inline-block;
+    background-size: 100px 200px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    color: black;
+    z-index: 1;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: white;
+    position: absolute;
+    background-image: url(1800stick.jpg);
+    left: 150px;
+    top: 900px;
+    border-radius: 6px;
+    border: 5px solid black;
+}
+
+
+.stick1870 {
+    height: 100px;
+    width: 200px;
+    display: inline-block;
+    background-size: 100px 200px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    color: black;
+    z-index: 1;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: white;
+    position: absolute;
+    background-image: url(1870stick.jpg);
+    left: 500px;
+    top: 900px;
+    border-radius: 6px;
+    border: 5px solid black;
+}
+
+.stick1920 {
+    height: 100px;
+    width: 200px;
+    display: inline-block;
+    background-size: 100px 200px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    color: black;
+    z-index: 1;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: white;
+    position: absolute;
+    background-image: url(1920stick.png);
+    left: 825px;
+    top: 900px;
+    border-radius: 6px;
+    border: 5px solid black;
+}
+
+.stick1960 {
+    height: 100px;
+    width: 200px;
+    display: inline-block;
+    background-size: 100px 200px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    color: black;
+    z-index: 1;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: white;
+    position: absolute;
+    background-image: url(1960stick.jpg);
+    left: 1150px;
+    top: 900px;
+    border-radius: 6px;
+    border: 5px solid black;
+}
+
+.modernstick {
+    height: 100px;
+    width: 200px;
+    display: inline-block;
+    background-size: 100px 200px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    color: black;
+    z-index: 1;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: white;
+    position: absolute;
+    background-image: url(modernstick.png);
+    left: 1500px;
+    top: 900px;
+    border-radius: 6px;
+    border: 5px solid black;
+}
+
+#search {
+    padding: 6px;
+    margin-left: 900px;
+    border-color: aqua;
+    border-width: 4px;
+    border-radius: 4px;
+}
+
+button {
+    padding: 6px;
+    margin-top: 12px;
+    background-color: aqua;
+    color: black;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+}

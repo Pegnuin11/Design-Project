@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(186, 80, 149);
+}
+
+header {
+    width: 100%;
+    height: 100px;
+    background-color: rgb(113, 217, 227);
+    text-align: center;
+    position: fixed;
+    z-index: 2;
+}
+
+.header {
+    position: relative;
+    top: 30px;
+    text-align: center;
+    z-index: 3;
+}
+
+.header-triangle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background-color: rgb(160, 32, 240);
+    z-index: 1;
+    clip-path: polygon(0% 0%, 55% 100%, 0% 100%);
+}
+
+nav {
+    position: fixed;
+    width: 100%;
+    top: 100px;
+    z-index: 4;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: black;
+}
+
+ul li {
+    float: left;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 18px 32px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    background-color: rgba(155, 15, 3);
+}
+
+#search {
+    padding: 6px;
+    margin-left: 900px;
+    border-color: aqua;
+    border-width: 4px;
+    border-radius: 4px;
+}
+
+button {
+    padding: 6px;
+    margin-top: 12px;
+    background-color: aqua;
+    color: black;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.imageBlade,
+.imageShaft,
+.imageFlex,
+.imageKick,
+.imageLie,
+.imageToe,
+.imageGrip,
+.imageLength {
+    width: 700px;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    float: right;
+    margin-right: 100px;
+    margin-bottom: 50px;
+    border-radius: 10px;
+    border: 5px solid black;
+}
+
+.imageBlade {
+    background-image: url("https://cdn.shopify.com/s/files/1/0601/9317/7836/files/sher-wood-hockey-player-blade-chart-2018.jpg?v=1709028472");
+    margin-top: -300px;
+}
+
+.imageShaft {
+    background-image: url("https://www.hockeymonkey.com/media/catalog/category/Hockey-Shafts-_-Replacement-Blades.jpg");
+    margin-top: -300px;
+}
+
+.imageFlex {
+    background-image: url("https://cdn.shopify.com/s/files/1/0314/1049/files/Ovechkin_powerful_flex_shot_-_stiffness_1024x1024.jpg?1630326127539624667");
+    margin-top: -300px;
+}
+
+.imageKick {
+    background-image: url("https://cdn.shopify.com/s/files/1/0270/0961/3890/files/KickPoint.jpg?v=1591258600");
+    margin-top: -300px;
+}
+
+.imageLie {
+    background-image: url("https://www.hockeyskillstraining.com/wp-content/uploads/2019/06/Hockey-Training-Tip-940x675.png");
+    margin-top: -300px;
+}
+
+.imageToe {
+    background-image: url("https://cdn.shopify.com/s/files/1/0552/3217/files/hockey-curve-heel-toe.jpg?3148");
+    margin-top: -300px;
+}
+
+.imageGrip {
+    background-image: url("https://www.total-hockey.com/cdn/shop/collections/Collection_Banner_-_Grips_Rital_8cfdb653-bd5f-401c-9468-4f33b777d9f3.png?v=1744107760&width=2600");
+    margin-top: -300px;
+}
+
+.imageLength {
+    background-image: url("https://cdn.media.amplience.net/i/scheelspoc/hockey-stick-size-guide?fmt=auto");
+    margin-top: -300px;
+}
+
+
+.backgroundBlade,
+.backgroundShaft,
+.backgroundFlex,
+.backgroundKick,
+.backgroundLie,
+.backgroundToe,
+.backgroundGrip,
+.backgroundLength {
+    width: 45%;
+    background-color: aqua;
+    padding: 20px;
+    margin: 30px 0 80px 120px;
+    border-radius: 10px;
+    clear: right;
+    border: 5px solid black;
+}

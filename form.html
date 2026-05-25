@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Stick Selector</title>
+    <link rel="stylesheet" href="styles4.css">
+</head>
+
+<body>
+    <header class="top-header">
+        <h1 class="header">Stick Selector</h1>
+        <div class="header-triangle"></div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home Page</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="design.html">Design</a></li>
+            <li><a href="form.html">Stick Selector</a></li>
+            <li><a href="table.html">Hockey Sticks & Player Fit</a></li>
+            <li><input type="text" id="search" placeholder="Search Page"
+                    onkeydown="if(event.key === 'Enter') goToPage()">
+                <button onclick="goToPage()">Go</button>
+            </li>
+        </ul>
+    </nav>
+    <br><br><br><br><br><br><br><br><br>
+
+    <section class="selector-box">
+
+        <h1>Find Your Perfect Stick</h1>
+
+        <form id="stickForm">
+
+            <label>Position</label>
+            <select id="position">
+                <option>Forward</option>
+                <option>Defense</option>
+            </select>
+
+            <label>Play Style</label>
+            <select id="playstyle">
+                <option>Sniper</option>
+                <option>Playmaker</option>
+                <option>Power Player</option>
+                <option>Defensive</option>
+                <option>Balanced</option>
+            </select>
+
+            <label>Shot Type</label>
+            <select id="shotType">
+                <option>Quick Release</option>
+                <option>Power Shots</option>
+                <option>Balanced</option>
+            </select>
+
+            <label>Stick Feel</label>
+            <select id="feel">
+                <option>Ultra Light</option>
+                <option>Balanced</option>
+                <option>Strong and Durable</option>
+            </select>
+
+            <label>Puck Handling</label>
+            <select id="handling">
+                <option>Elite Hands</option>
+                <option>Good Control</option>
+                <option>Simple and Reliable</option>
+            </select>
+
+            <label>Skill Level</label>
+            <select id="skill">
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+                <option>Elite</option>
+            </select>
+
+            <label>Stick Preference</label>
+            <select id="preference">
+                <option>Fast Shooting</option>
+                <option>Maximum Power</option>
+                <option>All Around</option>
+            </select>
+
+            <input type="submit" value="Get Recommendation">
+
+        </form>
+
+        <section id="resultBox">
+            <h2 id="resultTitle"></h2>
+            <p id="resultText"></p>
+        </section>
+
+    </section>
+
+
+    <script>
+        function goToPage() {
+
+            let search = document
+                .getElementById("search")
+                .value
+                .toLowerCase()
+                .trim();
+
+            let searchNumber = Number(search);
+
+            if (
+                search === "home" ||
+                search === "home page" ||
+                search === "homepage" ||
+                search === "index"
+            ) {
+                window.location.href = "index.html";
+            }
+
+            else if (
+                search === "history" ||
+                search === "history page" ||
+                search === "historypage" ||
+                search === "modern" ||
+                search === "modern day" ||
+                search === "modernday" ||
+                (!isNaN(searchNumber) && searchNumber >= 1800 && searchNumber <= 2026)
+            ) {
+                window.location.href = "history.html";
+            }
+
+            else if (
+                search === "parts" ||
+                search === "parts page" ||
+                search === "partspage" ||
+                search === "designpage" ||
+                search === "design page" ||
+                search === "design"
+            ) {
+                window.location.href = "design.html";
+            }
+
+            else if (
+                search === "stick picker" ||
+                search === "stickpicker" ||
+                search === "picker" ||
+                search === "custom" ||
+                search === "chooser" ||
+                search === "stick selector" ||
+                search === "stickselecotr" ||
+                search === "selector"
+            ) {
+                window.location.href = "form.html";
+            }
+
+            else if (
+                search === "table" ||
+                search === "players" ||
+                search === "type" ||
+                search === "types"
+            ) {
+                window.location.href = "table.html";
+            }
+
+            else if (
+                search === "katz"
+            ) {
+                window.location.href = "katz.html";
+            }
+
+            else {
+                alert("Page not found");
+            }
+        }
+
+        <!--ChatGPT Helped Make The Logic In The Following JavaSript To Make It Work-->
+        document.getElementById("stickForm").addEventListener("submit", function (event) {
+
+            event.preventDefault();
+
+            let sticks = {
+                "Bauer Vapor FlyLite": 0,
+                "Bauer Proto R": 0,
+                "CCM FT8 Pro": 0,
+                "CCM Ribcor Trigger 9 Pro": 0,
+                "CCM Tacks XF Pro": 0,
+                "Warrior LX3 Pro": 0,
+                "Warrior Novium 2 Pro": 0,
+                "Sherwood Rekker Morph Pro": 0,
+                "True HZRDUS 9X4": 0,
+                "Tracer": 0
+            };
+
+            let position = document.getElementById("position").value;
+            let playstyle = document.getElementById("playstyle").value;
+            let shotType = document.getElementById("shotType").value;
+            let feel = document.getElementById("feel").value;
+            let handling = document.getElementById("handling").value;
+            let skill = document.getElementById("skill").value;
+            let preference = document.getElementById("preference").value;
+
+
+
+            if (position === "Forward") {
+                sticks["Bauer Vapor FlyLite"] += 2;
+                sticks["CCM Ribcor Trigger 9 Pro"] += 2;
+                sticks["Sherwood Rekker Morph Pro"] += 2;
+                sticks["True HZRDUS 9X4"] += 1;
+            }
+
+            if (position === "Defense") {
+                sticks["CCM Tacks XF Pro"] += 2;
+                sticks["Warrior Novium 2 Pro"] += 2;
+                sticks["Warrior LX3 Pro"] += 1;
+            }
+
+
+
+            if (playstyle === "Sniper") {
+                sticks["CCM Ribcor Trigger 9 Pro"] += 3;
+                sticks["Bauer Vapor FlyLite"] += 2;
+                sticks["True HZRDUS 9X4"] += 2;
+            }
+
+            if (playstyle === "Playmaker") {
+                sticks["Bauer Proto R"] += 3;
+                sticks["Tracer"] += 2;
+                sticks["Bauer Vapor FlyLite"] += 1;
+            }
+
+            if (playstyle === "Power Player") {
+                sticks["CCM Tacks XF Pro"] += 3;
+                sticks["Warrior Novium 2 Pro"] += 2;
+            }
+
+            if (playstyle === "Defensive") {
+                sticks["Warrior LX3 Pro"] += 2;
+                sticks["CCM Tacks XF Pro"] += 2;
+            }
+
+            if (playstyle === "Balanced") {
+                sticks["CCM FT8 Pro"] += 2;
+                sticks["Tracer"] += 2;
+                sticks["Bauer Proto R"] += 1;
+            }
+
+
+
+            if (shotType === "Quick Release") {
+                sticks["CCM Ribcor Trigger 9 Pro"] += 3;
+                sticks["Bauer Vapor FlyLite"] += 2;
+                sticks["Sherwood Rekker Morph Pro"] += 2;
+            }
+
+            if (shotType === "Power Shots") {
+                sticks["CCM Tacks XF Pro"] += 3;
+                sticks["Warrior Novium 2 Pro"] += 3;
+                sticks["CCM FT8 Pro"] += 1;
+            }
+
+            if (shotType === "Balanced") {
+                sticks["CCM FT8 Pro"] += 2;
+                sticks["Bauer Proto R"] += 2;
+                sticks["Tracer"] += 1;
+            }
+
+
+
+            if (feel === "Ultra Light") {
+                sticks["Bauer Vapor FlyLite"] += 2;
+                sticks["True HZRDUS 9X4"] += 2;
+            }
+
+            if (feel === "Balanced") {
+                sticks["CCM FT8 Pro"] += 2;
+                sticks["Bauer Proto R"] += 2;
+            }
+
+            if (feel === "Strong and Durable") {
+                sticks["CCM Tacks XF Pro"] += 2;
+                sticks["Warrior Novium 2 Pro"] += 2;
+            }
+
+
+
+            if (handling === "Elite Hands") {
+                sticks["Bauer Vapor FlyLite"] += 2;
+                sticks["Bauer Proto R"] += 2;
+                sticks["Tracer"] += 1;
+            }
+
+            if (handling === "Good Control") {
+                sticks["CCM FT8 Pro"] += 2;
+                sticks["Sherwood Rekker Morph Pro"] += 1;
+            }
+
+            if (handling === "Simple and Reliable") {
+                sticks["CCM Tacks XF Pro"] += 1;
+                sticks["Warrior LX3 Pro"] += 2;
+            }
+
+
+
+            if (skill === "Beginner") {
+                sticks["Tracer"] += 2;
+                sticks["Warrior LX3 Pro"] += 1;
+            }
+
+            if (skill === "Intermediate") {
+                sticks["CCM FT8 Pro"] += 1;
+                sticks["Bauer Proto R"] += 1;
+            }
+
+            if (skill === "Advanced") {
+                sticks["Bauer Vapor FlyLite"] += 1;
+                sticks["CCM Ribcor Trigger 9 Pro"] += 1;
+            }
+
+            if (skill === "Elite") {
+                sticks["True HZRDUS 9X4"] += 2;
+                sticks["Bauer Vapor FlyLite"] += 2;
+                sticks["CCM FT8 Pro"] += 1;
+            }
+
+
+            if (preference === "Fast Shooting") {
+                sticks["CCM Ribcor Trigger 9 Pro"] += 3;
+                sticks["Bauer Vapor FlyLite"] += 2;
+            }
+
+            if (preference === "Maximum Power") {
+                sticks["CCM Tacks XF Pro"] += 3;
+                sticks["Warrior Novium 2 Pro"] += 3;
+            }
+
+            if (preference === "All Around") {
+                sticks["CCM FT8 Pro"] += 2;
+                sticks["Bauer Proto R"] += 2;
+                sticks["Tracer"] += 2;
+            }
+
+
+
+            let bestStick = "";
+            let highestScore = -1;
+
+            for (let stick in sticks) {
+
+                if (sticks[stick] > highestScore) {
+
+                    highestScore = sticks[stick];
+                    bestStick = stick;
+
+                }
+
+            }
+
+
+            let descriptions = {
+                "Bauer Vapor FlyLite": "Built for elite speed, fast hands, and quick release shots.",
+
+                "Bauer Proto R": "An advanced all-around stick with elite puck feel and balance.",
+
+                "CCM FT8 Pro": "A balanced stick designed for powerful shots and strong overall performance.",
+
+                "CCM Ribcor Trigger 9 Pro": "Perfect for snipers who want the quickest release possible.",
+
+                "CCM Tacks XF Pro": "Made for strong players who focus on power and heavy shots.",
+
+                "Warrior LX3 Pro": "Reliable two-way stick with good defensive performance.",
+
+                "Warrior Novium 2 Pro": "Designed for maximum shot power and physical players.",
+
+                "Sherwood Rekker Morph Pro": "Lightweight stick with fast release and offensive focus.",
+
+                "True HZRDUS 9X4": "Ultra-light elite stick for high speed offensive players.",
+
+                "Tracer": "A balanced stick that works well for many different play styles."
+            };
+
+
+            document.getElementById("resultTitle").innerHTML = bestStick;
+
+            document.getElementById("resultText").innerHTML = descriptions[bestStick];
+
+        });
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+.overlay-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.secure-btn {
+    padding: 24px 48px;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    background-color: blue;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.secure-btn:hover {
+    background-color: blue;
+    transform: scale(1.05);
+}
+
+.secure-btn:active {
+    transform: scale(0.98);
+}
+
+body {
+    background-image: url('katz.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 95vh;
+}
+
+.disclaimer{
+    position: absolute;
+    bottom: 0px;
+}

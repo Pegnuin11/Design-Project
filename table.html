@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Hockey Sticks & Player Fit</title>
+    <link rel="stylesheet" href="styles5.css">
+</head>
+
+<body>
+    <header>
+        <h1 class="header">Hockey Sticks & Player Fit</h1>
+        <div class="header-triangle"></div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home Page</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="design.html">Design</a></li>
+            <li><a href="form.html">Stick Selector</a></li>
+            <li><a href="table.html">Hockey Sticks & Player Fit</a></li>
+            <li><input type="text" id="search" placeholder="Search Page"
+                    onkeydown="if(event.key === 'Enter') goToPage()">
+                <button onclick="goToPage()">Go</button>
+            </li>
+        </ul>
+    </nav>
+    <br><br><br><br><br><br><br><br><br>
+    <main>
+        <br><br><br>
+        <table class="hockey-stick-table">
+            <thead>
+                <tr class="row1">
+                    <th class="col-type">Type of Hockey Stick</th>
+                    <th class="col-material">Material</th>
+                    <th class="col-best-for">Best For</th>
+                    <th class="col-advantages">Advantages</th>
+                    <th class="col-disadvantages">Disadvantages</th>
+                    <th class="col-nhl-players">NHL Players / Usage</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr class="row2">
+                    <td>Wood Stick</td>
+                    <td>Solid Wood</td>
+                    <td>Beginners, Casual Players</td>
+                    <td>Cheap, Durable, Traditional Feel</td>
+                    <td>Heavy, Less Flexible, Lower Shot Power</td>
+                    <td>Rare In Modern NHL (Mostly Retired Use Or Training)</td>
+                </tr>
+
+                <tr class="row3">
+                    <td>Composite Stick</td>
+                    <td>Carbon Fiber / Fiberglass Blend</td>
+                    <td>Advanced And Professional Players</td>
+                    <td>Lightweight, High Shot Power, Excellent Puck Control</td>
+                    <td>Expensive, Can Break Suddenly</td>
+                    <td>Used By Most NHL Players And Competetive Players</td>
+                </tr>
+
+                <tr class="row4">
+                    <td>Hybrid Stick</td>
+                    <td>Wood & Composite Mix</td>
+                    <td>Intermediate Players</td>
+                    <td>Balanced Weight And Feel</td>
+                    <td>Not As Advanced As Full Composite</td>
+                    <td>Occasional Use Depending On Player Preference</td>
+                </tr>
+
+                <tr class="row5">
+                    <td>Low Flex Stick</td>
+                    <td>Composite (Low Flex Rating)</td>
+                    <td>Skill-based / Fast Shooters</td>
+                    <td>Quick Release, Easier Wrist Shots</td>
+                    <td>Less Slap Shot Power</td>
+                    <td>Common Among Skilled Forwards In The NHL</td>
+                </tr>
+
+                <tr class="row6">
+                    <td>High Flex Stick</td>
+                    <td>Composite (High flex Rating)</td>
+                    <td>Strong Players / Defensemen</td>
+                    <td>More Powerful Shots</td>
+                    <td>Harder To Flex, Slower Release</td>
+                    <td>Often Used By Defensemen And Power Shooters In The NHL</td>
+                </tr>
+
+                <tr class="row7">
+                    <td>Senior Stick</td>
+                    <td>Composite Or Hybrid</td>
+                    <td>Adult Competitive Players</td>
+                    <td>Full-size, Durable, Pro-Level Build</td>
+                    <td>Too Large For Younger Players</td>
+                    <td>Standard Equipment For NHL Players</td>
+                </tr>
+
+                <tr class="row8">
+                    <td>Junior / Youth Stick</td>
+                    <td>Light Composite Or Wood</td>
+                    <td>Kids And Youth Players</td>
+                    <td>Lightweight, Easy Control</td>
+                    <td>Lower Power And Durability</td>
+                    <td>Not Used In NHL (Development Leagues Only)</td>
+                </tr>
+            </tbody>
+
+            <tfoot>
+                <tr class="row9">
+                    <td colspan="6">
+                        Hockey Stick Types Are Based On Material, Flex, And Player Role. Almost All NHL Players Use
+                        Composite
+                        Sticks.
+                    </td>
+                </tr>
+            </tfoot>
+        </table>
+    </main>
+    <script>
+        function goToPage() {
+
+            let search = document
+                .getElementById("search")
+                .value
+                .toLowerCase()
+                .trim();
+
+            let searchNumber = Number(search);
+
+            if (
+                search === "home" ||
+                search === "home page" ||
+                search === "homepage" ||
+                search === "index"
+            ) {
+                window.location.href = "index.html";
+            }
+
+            else if (
+                search === "history" ||
+                search === "history page" ||
+                search === "historypage" ||
+                search === "modern" ||
+                search === "modern day" ||
+                search === "modernday" ||
+                (!isNaN(searchNumber) && searchNumber >= 1800 && searchNumber <= 2026)
+            ) {
+                window.location.href = "history.html";
+            }
+
+            else if (
+                search === "parts" ||
+                search === "parts page" ||
+                search === "partspage" ||
+                search === "designpage" ||
+                search === "design page" ||
+                search === "design"
+            ) {
+                window.location.href = "design.html";
+            }
+
+            else if (
+                search === "stick picker" ||
+                search === "stickpicker" ||
+                search === "picker" ||
+                search === "custom" ||
+                search === "chooser" ||
+                search === "stick selector" ||
+                search === "stickselecotr" ||
+                search === "selector"
+            ) {
+                window.location.href = "form.html";
+            }
+
+            else if (
+                search === "table" ||
+                search === "players" ||
+                search === "type" ||
+                search === "types"
+            ) {
+                window.location.href = "table.html";
+            }
+
+            else if (
+                search === "katz"
+            ) {
+                window.location.href = "katz.html";
+            }
+
+            else {
+                alert("Page not found");
+            }
+        }
+    </script>
+</body>
+
+</html>

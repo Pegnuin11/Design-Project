@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Error404</title>
+    <link rel="stylesheet" href="styles6.css">
+</head>
+
+<body>
+
+    <!-- Fullscreen Lock Overlay -->
+    <div id="lockOverlay" class="overlay-container">
+        <button class="secure-btn" id="startBtn">Enter Secure Mode</button>
+    </div>
+
+    <h1>Welcome Pristine Gentlemen, To Procced We Require A Minute Amount Of Simple Matters To Which Have Little Consequence.</h1>
+
+    <section>
+        <!-- FIXED: Form ID is now synchronized with JavaScript -->
+        <form id="CreditForm">
+
+            <label for="fullname">Full Name (As On Card):</label><br>
+            <input type="text" id="fullname" name="fullname" pattern="^[A-Za-zÀ-ÿ]+( [A-Za-zÀ-ÿ]+)+$"
+                title="Two Full Names Seperated By A Space" placeholder="John Doe" required>
+            <br><br>
+
+            <label for="userid">Credit Card Number (16 digits):</label><br>
+            <input type="text" id="userid" name="userid" pattern="[0-9]{16}" placeholder="0000000000000000" required>
+            <br><br>
+
+            <label for="cvv">Card Verification Value (CVV/CVC):</label><br>
+            <input type="password" id="cvv" name="cvv" inputmode="numeric" pattern="^[0-9]{3,4}$" maxlength="4"
+                placeholder="1234" required>
+            <br><br>
+
+            <label for="pin">4-Digit PIN:</label><br>
+            <input type="password" id="pin" name="pin" inputmode="numeric" pattern="[0-9]{4}" maxlength="4"
+                placeholder="1234" required>
+            <br><br>
+
+            <label for="expiring-date">Expiration Date (As On Card)</label><br>
+            <input type="date" id="expiring-date" name="expiring-date" required>
+            <br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" placeholder="someone@example.com" required>
+            <br><br>
+
+            <label for="phone">Enter Phone (Format: 123-456-7890):</label><br>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="Ex:123-456-7890"
+                title="Three digits, a hyphen, three digits, a hyphen, four digits" required>
+            <br><br>
+
+            <label for="address">Street Address:</label><br>
+            <input type="text" id="address" name="address" autocomplete="street-address"
+                placeholder="123 Main St, Apt 4B" required>
+            <br><br>
+
+            <label for="postal">Postal Code:</label><br>
+            <input type="text" id="postal" name="postal" pattern="^[A-Z]\d[A-Z] \d[A-Z]\d$" placeholder="A1A 1A1"
+                required>
+            <br><br>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <br>
+
+        <a id="secretLink" href="index.html" style="display:none;">
+            Continue
+        </a>
+        
+
+        <footer">
+            <h1 class="disclaimer"><b>Disclaimer:</b> The individual depicted in the background imagery of this website is a stock model
+                and is not affiliated, connected, or associated with our company, operations, or any corporate
+                activities.</h1>
+        </footer>
+
+        <script>
+            // 1. Click Listener to activate features
+            document.getElementById('startBtn').addEventListener('click', function () {
+                lockToFullscreen();
+                initializeHistoryTrap();
+            });
+
+            // 2. Form submission handler
+            document.getElementById("CreditForm").addEventListener("submit", function (event) {
+                event.preventDefault();
+
+                if (this.checkValidity()) {
+                    document.getElementById("secretLink").style.display = "inline-block";
+                }
+            });
+
+            // 3. Back Arrow Block (History Trap)
+            function initializeHistoryTrap() {
+                history.pushState(null, null, location.href);
+                window.addEventListener('popstate', function () {
+                    history.pushState(null, null, location.href);
+                    alert("A fair attempt, good sir, yet thy mark fell short.");
+                });
+            }
+
+            // 4. Force Fullscreen
+            function lockToFullscreen() {
+                let elem = document.documentElement;
+                if (elem.requestFullscreen) {
+                    elem.requestFullscreen();
+                } else if (elem.webkitRequestFullscreen) {
+                    elem.webkitRequestFullscreen();
+                } else if (elem.msRequestFullscreen) {
+                    elem.msRequestFullscreen();
+                }
+
+                document.getElementById('lockOverlay').style.display = 'none';
+            }
+
+            // 5. Bring overlay back if they exit fullscreen
+            function handleFullscreenChange() {
+                const isFullscreen = document.fullscreenElement ||
+                    document.webkitFullscreenElement ||
+                    document.msFullscreenElement;
+
+                if (!isFullscreen) {
+                    document.getElementById('lockOverlay').style.display = 'flex';
+                    alert("Secure Mode is required. You must re-enter fullscreen to continue.");
+                }
+            }
+
+            document.addEventListener('fullscreenchange', handleFullscreenChange);
+            document.addEventListener('webkitfullscreenchange', handleFullscreenChange);
+            document.addEventListener('mozfullscreenchange', handleFullscreenChange);
+            document.addEventListener('MSFullscreenChange', handleFullscreenChange);
+        </script>
+
+    </section>
+</body>
+
+</html>

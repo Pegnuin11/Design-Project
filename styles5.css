@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(186, 80, 149);
+}
+
+header {
+    width: 100%;
+    height: 100px;
+    background-color: rgb(113, 217, 227);
+    text-align: center;
+    position: fixed;
+    z-index: 2;
+}
+
+.header {
+    position: relative;
+    top: 30px;
+    text-align: center;
+    z-index: 3;
+}
+
+.header-triangle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background-color: rgb(160, 32, 240);
+    z-index: 1;
+    clip-path: polygon(0% 0%, 55% 100%, 0% 100%);
+}
+
+nav {
+    position: fixed;
+    width: 100%;
+    top: 100px;
+    z-index: 4;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: black;
+}
+
+ul li {
+    float: left;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 18px 32px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    background-color: rgba(155, 15, 3);
+}
+
+.hockey-stick-table {
+    width: 90%;
+    border-collapse: collapse;
+    margin-left: auto;
+    margin-right: auto; 
+}
+
+
+.hockey-stick-table {
+    width: 90%;
+    margin: auto;
+    margin-top: 40px;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 10px;
+    border: 5px solid black;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
+}
+
+.hockey-stick-table th,
+.hockey-stick-table td {
+    border: 3px solid black;
+    padding: 12px;
+    text-align: left;
+}
+
+.hockey-stick-table th {
+    background-color: black;
+    color: white;
+    font-size: 18px;
+}
+
+.hockey-stick-table td {
+    font-size: 15px;
+}
+
+.row2,
+.row4,
+.row6,
+.row8 {
+    background-color: lightgray;
+}
+
+.row3,
+.row5,
+.row7 {
+    background-color: white;
+}
+
+.row2:hover,
+.row3:hover,
+.row4:hover,
+.row5:hover,
+.row6:hover,
+.row7:hover,
+.row8:hover {
+    background-color: paleturquoise;
+    transition: 0.5s;
+}
+
+.row9 td {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+#search {
+    padding: 6px;
+    margin-left: 900px;
+    border-color: aqua;
+    border-width: 4px;
+    border-radius: 4px;
+}
+
+button {
+    padding: 6px;
+    margin-top: 12px;
+    background-color: aqua;
+    color: black;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+}
